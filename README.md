@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://heyshow.me/"><strong>Visit Hey! Show.Me</strong></a> ·
-  <a href="https://heyshow.me/docs">Product help</a> ·
+  <a href="docs/README.md">Documentation</a> ·
   <a href="docs/integrations.md">Integration overview</a> ·
   <a href="https://cnerd.ai/">Made by CNERD</a>
 </p>
@@ -28,7 +28,7 @@ A customer has a question about the page they’re on. They open the support but
 ## Explore the product
 
 - [Hey! Show.Me home](https://heyshow.me/) introduces the product and shows sample conversations by industry.
-- [Product help](https://heyshow.me/docs) covers the visitor and team experience.
+- [Documentation](docs/README.md) links to the full visitor, representative, administrator, and troubleshooting guides.
 - [Website widget guide](https://heyshow.me/widget-guide) covers website setup and launcher styles.
 - [Integration overview](docs/integrations.md) explains the website, Mac, API, and MCP paths.
 

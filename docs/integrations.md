@@ -1,6 +1,6 @@
 # Integrating Hey! Show.Me
 
-[Product home](https://heyshow.me/) · [Product help](https://heyshow.me/docs) · [GitHub overview](../README.md)
+[Product home](https://heyshow.me/) · [Documentation index](README.md) · [GitHub overview](../README.md)
 
 ## Put live help on your website
 
@@ -15,6 +15,8 @@ Use a link to [heyshow.me](https://heyshow.me/) when you want to introduce the p
 ## Use it from a Mac
 
 Visitors use the website’s support button in their browser. Invited representatives sign in to the [representative desk](https://heyshow.me/desk) to handle conversations. During a call, the browser prompts for access when you choose to use your microphone, camera, or screen.
+
+For native desktop workflows, see the [desktop app guide](https://heyshow.me/docs#desktop-app).
 
 For Mac automation through Shortcuts, AppleScript, or a command-line tool, contact CNERD to discuss the workflow and the actions you need.
 
